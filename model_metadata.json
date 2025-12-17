@@ -1,0 +1,27 @@
+{
+    "best_params": {
+        "mnb__alpha": 0.01
+    },
+    "best_cv_accuracy": 0.886122189016913,
+    "timestamp": "20251104_003847",
+    "model_type": "NaiveBayes + TF-IDF",
+    "vectorizer": {
+        "max_features": 5000,
+        "stop_words": "english",
+        "ngram_range": [
+            1,
+            2
+        ]
+    },
+    "param_grid": {
+        "mnb__alpha": [
+            0.001,
+            0.01,
+            0.1,
+            0.5,
+            1,
+            5,
+            10
+        ]
+    }
+}
